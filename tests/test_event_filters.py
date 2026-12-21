@@ -2139,8 +2139,6 @@ class TestCatConstraint(unittest.TestCase):
         cat = cat_factory.create_cat()
         test_dict = {
             CatGroup.STARCLAN: CatGroup.STARCLAN_ID,
-            CatGroup.DARK_FOREST: CatGroup.DARK_FOREST_ID,
-            CatGroup.UNKNOWN_RESIDENCE: CatGroup.UNKNOWN_RESIDENCE_ID,
         }
         for group, group_id in test_dict.items():
             cat.status.add_to_group(group_id)
@@ -2192,8 +2190,6 @@ class TestCatConstraint(unittest.TestCase):
         test_dict = {
             CatGroup.PLAYER_CLAN: CatGroup.PLAYER_CLAN_ID,
             CatGroup.STARCLAN: CatGroup.STARCLAN_ID,
-            CatGroup.DARK_FOREST: CatGroup.DARK_FOREST_ID,
-            CatGroup.UNKNOWN_RESIDENCE: CatGroup.UNKNOWN_RESIDENCE_ID,
             CatGroup.OTHER_CLAN: "5",
         }
         game.used_group_IDs["5"] = CatGroup.OTHER_CLAN
@@ -2215,8 +2211,6 @@ class TestCatConstraint(unittest.TestCase):
         test_dict = {
             CatGroup.PLAYER_CLAN: CatGroup.PLAYER_CLAN_ID,
             CatGroup.STARCLAN: CatGroup.STARCLAN_ID,
-            CatGroup.DARK_FOREST: CatGroup.DARK_FOREST_ID,
-            CatGroup.UNKNOWN_RESIDENCE: CatGroup.UNKNOWN_RESIDENCE_ID,
             CatGroup.OTHER_CLAN: "5",
             "afterlife": CatGroup.STARCLAN_ID,
             "match:r_c": CatGroup.PLAYER_CLAN_ID,

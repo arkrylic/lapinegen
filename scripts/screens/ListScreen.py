@@ -539,10 +539,6 @@ class ListScreen(Screens):
                 self.get_cotc_cats()
             elif new_group == "starclan":
                 self.get_sc_cats()
-            elif new_group == "unknown_residence":
-                self.get_ur_cats()
-            elif new_group == "dark_forest":
-                self.get_df_cats()
             self.update_cat_list(
                 self.cat_list_bar_elements["search_bar_entry"].get_text()
             )
@@ -574,13 +570,7 @@ class ListScreen(Screens):
 
         # adding in the guide if necessary, this ensures the guide isn't affected by sorting as we always want them to
         # be the first cat on the list
-        if (
-            self.current_group == "dark_forest"
-            and game.clan.instructor.status.group == CatGroup.DARK_FOREST
-        ) or (
-            self.current_group == "starclan"
-            and game.clan.instructor.status.group == CatGroup.STARCLAN
-        ):
+        if (self.current_group == "starclan"):
             if game.clan.instructor in self.full_cat_list:
                 self.full_cat_list.remove(game.clan.instructor)
             self.full_cat_list.insert(0, game.clan.instructor)
@@ -692,16 +682,10 @@ class ListScreen(Screens):
         elif self.current_group == "starclan":
             self.set_bg("starclan")
             self.update_heading_text("general.starclan")
-        elif self.current_group == "unknown_residence":
-            self.set_bg("unknown_residence")
-            self.update_heading_text("general.unknown_residence")
-        elif self.current_group == "dark_forest":
-            self.set_bg("dark_forest")
-            self.update_heading_text("general.dark_forest")
 
     def get_group_temper_message(self):
         # UR and COTC has no alignment and no message
-        if self.current_group in ("unknown_residence", "cotc"):
+        if self.current_group in ("cotc"):
             self.temper_message.hide()
             return ""
 
@@ -711,15 +695,9 @@ class ListScreen(Screens):
             group = self.clan_name
             first_temper, second_temper = game.clan.temperament
 
-        else:
-            if self.current_group == "dark_forest":
-                group = i18n.t(f"general.the_dark_forest")
-            else:
-                group = i18n.t(f"general.{self.current_group}")
-            if self.current_group == "starclan":
-                first_temper, second_temper = game.starclan.temperament
-            else:
-                first_temper, second_temper = game.dark_forest.temperament
+        elif self.current_group == "starclan":
+            group = i18n.t(f"general.{self.current_group}")
+            first_temper, second_temper = game.starclan.temperament
 
         first = i18n.t(f"screens.leader_den.{first_temper}")
         second = i18n.t(f"screens.leader_den.{second_temper}")
@@ -736,10 +714,6 @@ class ListScreen(Screens):
         if game.last_list_forProfile:
             if game.last_list_forProfile == "starclan":
                 self.get_sc_cats()
-            elif game.last_list_forProfile == "dark_forest":
-                self.get_df_cats()
-            elif game.last_list_forProfile == "unknown_residence":
-                self.get_ur_cats()
             elif game.last_list_forProfile == "cotc":
                 self.get_cotc_cats()
             else:
@@ -784,37 +758,5 @@ class ListScreen(Screens):
                 the_cat.ID != game.clan.instructor.ID
                 and the_cat.status.group == CatGroup.STARCLAN
                 and not the_cat.faded
-            ):
-                self.full_cat_list.append(the_cat)
-
-    def get_df_cats(self):
-        """
-        grabs dark forest cats
-        """
-        self.current_group = "dark_forest"
-        self.death_status = "dead"
-        self.full_cat_list = []
-
-        for the_cat in Cat.all_cats_list:
-            if (
-                the_cat.ID != game.clan.instructor.ID
-                and the_cat.status.group == CatGroup.DARK_FOREST
-                and not the_cat.faded
-            ):
-                self.full_cat_list.append(the_cat)
-
-    def get_ur_cats(self):
-        """
-        grabs unknown residence cats
-        """
-        self.current_group = "unknown_residence"
-        self.death_status = "dead"
-        self.full_cat_list = []
-        for the_cat in Cat.all_cats_list:
-            if (
-                the_cat.ID != game.clan.instructor.ID
-                and the_cat.status.group == CatGroup.UNKNOWN_RESIDENCE
-                and not the_cat.faded
-                and the_cat.status.is_near(CatGroup.PLAYER_CLAN_ID)
             ):
                 self.full_cat_list.append(the_cat)
