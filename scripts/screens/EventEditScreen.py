@@ -1350,6 +1350,7 @@ class EventEditScreen(Screens):
             tool_tip_text="buttons.edit_plains",
             anchors={"top_target": self.biome_tab_buttons["mountainous"]},
         )
+        # why does this use the dark forest icon? I won't touch it just in case...
         self.biome_tab_buttons["beach"] = UISurfaceImageButton(
             ui_scale(pygame.Rect((27, 10), (37, 37))),
             Icon.DARKFOREST,

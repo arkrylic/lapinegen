@@ -503,14 +503,6 @@ def rebuild_bgs():
                 pygame.image.load("resources/images/starclanbg.png").convert_alpha(),
                 temp_screen_size,
             ),
-            "darkforest": pygame.transform.scale(
-                pygame.image.load("resources/images/darkforestbg.png").convert_alpha(),
-                temp_screen_size,
-            ),
-            "unknown_residence": pygame.transform.scale(
-                pygame.image.load("resources/images/urbg.png").convert(),
-                temp_screen_size,
-            ),
         },
         "dark": {
             "default": pygame.transform.scale(bg_dark, temp_screen_size),
@@ -522,14 +514,6 @@ def rebuild_bgs():
                 pygame.image.load("resources/images/starclanbg.png").convert_alpha(),
                 temp_screen_size,
             ),
-            "darkforest": pygame.transform.scale(
-                pygame.image.load("resources/images/darkforestbg.png").convert_alpha(),
-                temp_screen_size,
-            ),
-            "unknown_residence": pygame.transform.scale(
-                pygame.image.load("resources/images/urbg.png").convert(),
-                temp_screen_size,
-            ),
         },
     }
 
@@ -538,8 +522,6 @@ def rebuild_bgs():
             if name not in (
                 "default",
                 "mainmenu_bg",
-                "darkforest",
-                "unknown_residence",
                 "starclan",
             ):
                 default_fullscreen_bgs[theme][name] = process_blur_bg(
@@ -552,7 +534,7 @@ def rebuild_bgs():
                     vignette_strength=0,
                     fade_color=None,
                 )
-            elif name in ("mainmenu_bg", "darkforest", "unknown_residence"):
+            elif name == "mainmenu_bg":
                 default_fullscreen_bgs[theme][name] = process_blur_bg(
                     default_fullscreen_bgs[theme][name], theme=theme, blur_radius=10
                 )

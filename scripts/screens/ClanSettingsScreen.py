@@ -337,12 +337,7 @@ class ClanSettingsScreen(Screens):
                 continue
 
             if cat.dead:
-                if cat.status.group == CatGroup.STARCLAN:
-                    starclan += 1
-                elif cat.status.group == CatGroup.DARK_FOREST:
-                    df += 1
-                else:
-                    ur += 1
+                starclan += 1
                 continue
 
             if cat.status.is_outsider:
@@ -374,8 +369,6 @@ class ClanSettingsScreen(Screens):
             text_kwargs={
                 "living": str(living_cats),
                 "starclan": str(starclan),
-                "darkforest": str(df),
-                "unknownresidence": str(ur),
                 "medcats": str(med_cats),
                 "medcatapps": str(med_cat_apprentices),
                 "warriors": str(warriors),

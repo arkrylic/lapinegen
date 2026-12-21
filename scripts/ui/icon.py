@@ -12,6 +12,7 @@ class Icon(StrEnum):
     CAT_HEAD = "\U0001f431"
 
     STARCLAN = "\u26ea"
+    # the dark forest icon needs to stay because it's used in the event editor for some reason
     DARKFOREST = "\U0001f4a7"
     CLAN_PLAYER = "\u2302"
     CLAN_OTHER = "\U0001f3f0"

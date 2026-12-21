@@ -88,8 +88,6 @@ def json_load(version_info: dict):
         if cat.status.rank in (CatRank.LEADER, CatRank.DEPUTY, CatRank.MEDICINE_CAT):
             if cat.status.group == CatGroup.STARCLAN:
                 game.starclan.adjust_facets_by_cat(cat)
-            elif cat.status.group == CatGroup.DARK_FOREST:
-                game.dark_forest.adjust_facets_by_cat(cat)
 
         load_conditions(cat, version_info)
 

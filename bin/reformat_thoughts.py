@@ -98,8 +98,6 @@ def reformat():
             if t.get("random_living_status"):
                 if (
                     "starclan" in t.get("random_living_status")
-                    and "darkforest" in t.get("random_living_status")
-                    and "unknownresidence" in t.get("random_living_status")
                     and "living" in t.get("random_living_status")
                 ):
                     # there's at least one thought that does this for some reason, so we're just gonna try and catch it
@@ -108,18 +106,12 @@ def reformat():
                     r_c["group"] = ["-afterlife"]
                 elif (
                     "starclan" in t.get("random_living_status")
-                    and "darkforest" in t.get("random_living_status")
-                    and "unknownresidence" in t.get("random_living_status")
                 ):
                     r_c["group"] = ["afterlife"]
                 else:
                     r_c["group"] = []
                     if "starclan" in t.get("random_living_status"):
                         r_c["group"].append("starclan")
-                    if "darkforest" in t.get("random_living_status"):
-                        r_c["group"].append("dark_forest")
-                    if "unknownresidence" in t.get("random_living_status"):
-                        r_c["group"].append("unknown_residence")
 
             if t.get("random_outside_status"):
                 if "clancat" in t["random_outside_status"]:

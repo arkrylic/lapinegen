@@ -65,12 +65,8 @@ class ListScreen(Screens):
 
     def __init__(self, name=None):
         super().__init__(name)
-        self.ur_bg_image = pygame.image.load("resources/images/urbg.png").convert()
         self.sc_bg_image = pygame.image.load(
             "resources/images/starclanbg.png"
-        ).convert_alpha()
-        self.df_bg_image = pygame.image.load(
-            "resources/images/darkforestbg.png"
         ).convert_alpha()
         self.search_bar_image = pygame.image.load(
             "resources/images/search_bar.png"
@@ -392,19 +388,6 @@ class ListScreen(Screens):
         )
 
         # BG IMAGES
-        self.add_bgs(
-            {
-                "unknown_residence": pygame.transform.scale(
-                    self.ur_bg_image,
-                    game_screen_size,
-                ),
-                "dark_forest": pygame.transform.scale(
-                    self.df_bg_image,
-                    game_screen_size,
-                ),
-            },
-            radius=10,
-        )
         self.add_bgs(
             {
                 "starclan": pygame.transform.scale(

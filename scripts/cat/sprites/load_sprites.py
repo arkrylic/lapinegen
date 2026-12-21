@@ -337,8 +337,6 @@ class Sprites:
         spritesheets = [
             "fademask",
             "fadestarclan",
-            "fadedarkforest",
-            "fadeunknownresidence",
             "symbols",
             "heterochromiamask",
         ]
@@ -372,8 +370,6 @@ class Sprites:
         for i in range(0, 3):
             self.make_group("fademask", (i, 0), f"fademask{i}")
             self.make_group("fadestarclan", (i, 0), f"fadestarclan{i}")
-            self.make_group("fadedarkforest", (i, 0), f"fadedf{i}")
-            self.make_group("fadeunknownresidence", (i, 0), f"fadeur{i}")
 
         for data in data_jsons:
             # collar accs

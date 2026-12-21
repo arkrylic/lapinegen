@@ -657,10 +657,6 @@ class Screens:
         if cat.dead and not cat.faded:
             if cat.status.group == CatGroup.STARCLAN:
                 blur_bg = "starclan"
-            elif cat.status.group == CatGroup.DARK_FOREST:
-                blur_bg = "darkforest"
-            else:
-                blur_bg = "unknown_residence"
             self.set_bg(bg=bg, blur_bg=blur_bg)
         else:
             self.set_bg(bg=bg)

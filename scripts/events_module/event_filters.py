@@ -885,7 +885,7 @@ def _check_cat_standing(
         if tag == "afterlife":  # this just simplifies later checks
             groups.remove(tag)
             groups.extend(
-                [CatGroup.STARCLAN, CatGroup.DARK_FOREST, CatGroup.UNKNOWN_RESIDENCE]
+                [CatGroup.STARCLAN]
             )
 
     # if it's exclusionary, then we "flip" the group list to be all the groups that weren't mentioned
@@ -951,12 +951,6 @@ def _has_current_standing(cat, standing, groups, other_clan_id: str = None) -> b
     if CatGroup.STARCLAN in groups:
         if status_func(CatGroup.STARCLAN_ID):
             return True
-    if CatGroup.DARK_FOREST in groups:
-        if status_func(CatGroup.DARK_FOREST_ID):
-            return True
-    if CatGroup.UNKNOWN_RESIDENCE in groups:
-        if status_func(CatGroup.UNKNOWN_RESIDENCE_ID):
-            return True
     if CatGroup.PLAYER_CLAN in groups:
         if status_func(CatGroup.PLAYER_CLAN_ID):
             return True
@@ -981,14 +975,6 @@ def _has_past_standing(cat, standing, groups, other_clan_id: str = None) -> bool
             return True
     if CatGroup.STARCLAN in groups:
         if standing in cat.status.get_standing_with_group(CatGroup.STARCLAN_ID):
-            return True
-    if CatGroup.DARK_FOREST in groups:
-        if standing in cat.status.get_standing_with_group(CatGroup.DARK_FOREST_ID):
-            return True
-    if CatGroup.UNKNOWN_RESIDENCE in groups:
-        if standing in cat.status.get_standing_with_group(
-            CatGroup.UNKNOWN_RESIDENCE_ID
-        ):
             return True
     if CatGroup.PLAYER_CLAN in groups:
         if standing in cat.status.get_standing_with_group(CatGroup.PLAYER_CLAN_ID):
