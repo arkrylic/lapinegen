@@ -184,17 +184,6 @@
   },
   {
     "interaction_type": "offend",
-    "event_text": "At the Gathering, a spirit from o_c_n murmurs in m_c's ears, requesting that their message be passed on to o_c_n's leader. m_c ignores the spirit, who disappears with a frustrated hiss.",
-    "rel_change": -3,
-    "m_c": {
-      "trait": ["cold", "oblivious" ],
-      "skill": ["GHOST,1"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "offend",
     "event_text": "At the Gathering, m_c remarks on how o_c_n might need some nest-weaving tips from c_n, since o_c_n is still making nests from crabgrass and dandelion leaves. To no cat's surprise, o_c_n's leader takes offense at that.",
     "rel_change": -6,
     "m_c": {
@@ -276,17 +265,6 @@
       "skill": ["SPEAKER,1"],
       "trait": [ "bloodthirsty" ]
   },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "offend",
-    "event_text": "During the Gathering, m_c makes jokes at the expense of one of o_c_n's warriors. o_c_n's leader, horrified, informs m_c that this particular warrior passed away in the last moon. No way... m_c had no idea and totally can't see them hanging around in a white wisp at the edge of the meeting place.",
-    "rel_change": -4,
-    "m_c": {
-        "skill": ["GHOST,2"],
-        "trait": [ "troublesome" ]
-    },
     "player_clan_temper": ["any"],
     "other_clan_temper": ["any"]
   },
@@ -747,17 +725,6 @@
   },
   {
     "interaction_type": "provoke",
-    "event_text": "m_c senses a presence from beyond the grave hovering around o_c_n's leader at the Gathering, and makes sure to bring up this dead Clanmate every chance {PRONOUN/m_c/subject} {VERB/m_c/get/gets}, just to get under their skin.",
-    "rel_change": -5,
-    "m_c": {
-      "skill": ["GHOST,1"],
-      "trait": [ "troublesome", "bold", "shameless" ]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "provoke",
     "event_text": "As o_c_n's leader announces new apprentices at the Gathering, m_c interrupts to offer plenty of unsolicited advice about how best to train an apprentice.",
     "rel_change": -5,
     "m_c": {
@@ -972,17 +939,6 @@
     "rel_change": -3,
     "m_c": {
       "skill": [ "INSIGHTFUL,1", "SENSE,1"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "provoke",
-    "event_text": "During the Gathering, m_c wrinkles {PRONOUN/m_c/poss} nose and demands to know why o_c_n's leader stinks of lavender. o_c_n's leader looks wounded and replies that their dead mother used to wear lavender on her pelt.",
-    "rel_change": -5,
-    "m_c": {
-      "skill": [ "GHOST,1"],
-      "trait": [ "childish" ]
     },
     "player_clan_temper": ["any"],
     "other_clan_temper": ["any"]
@@ -1479,17 +1435,6 @@
     "rel_change": 5,
     "m_c": {
       "trait": ["charismatic", "compassionate", "playful", "confident"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "befriend",
-    "event_text": "At the Gathering, m_c goes out on a limb and admits to o_c_n's leader that their deceased parent is still hovering by them in spirit. o_c_n's leader bows their head, too overcome to speak.",
-    "rel_change": 5,
-    "m_c": {
-      "trait": ["daring", "bold" ],
-      "skill": ["GHOST,2"]
     },
     "player_clan_temper": ["any"],
     "other_clan_temper": ["any"]
@@ -2096,17 +2041,6 @@
   },
   {
     "interaction_type": "antagonize",
-    "event_text": "At the Gathering, m_c snarls and spits at o_c_n's leader, then feels a chill like ice water rush over {PRONOUN/m_c/poss} pelt. Starlight glimmers at the paws of o_c_n's leader, but m_c ignores it. Whatever spirit may be watching over o_c_n can take it up with {PRONOUN/m_c/object} another time.",
-    "rel_change": -5,
-    "m_c": {
-      "trait": ["fierce"],
-      "skill": ["GHOST,1"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "antagonize",
     "event_text": "At the Gathering, o_c_n's leader announces o_c_n has fortified their camp in anticipation of c_n's attacks. m_c replies that o_c_n mouse-brains who think weaving crabgrass with bracken counts as <i>fortifying</i> deserve to have their camp attacked.",
     "rel_change": -3,
     "m_c": {
@@ -2305,16 +2239,6 @@
     "m_c": {
       "skill": ["STAR,1"],
       "trait": ["cold"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "appease",
-    "event_text": "At the Gathering, m_c reveals to o_c_n's leader that one of the o_c_n warriors who died in a recent conflict came to m_c and spoke to {PRONOUN/m_c/object} about peace. o_c_n's leader admits the same warrior appeared in their dreams.",
-    "rel_change": 10,
-    "m_c": {
-      "skill": ["GHOST,3"]
     },
     "player_clan_temper": ["any"],
     "other_clan_temper": ["any"]

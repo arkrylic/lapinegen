@@ -6203,8 +6203,7 @@
                         ],
                         "stat": {
                             "skill": [
-                                "STAR,2",
-                                "GHOST,3"
+                                "STAR,2"
                             ]
                         }
                     }
@@ -23033,25 +23032,6 @@
                     }
                 },
                 "exp_gained": 15
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol nervously heads towards the unblinking eyes, unsure of what lies ahead. As the strange object comes into view, s_c0 begins to bristle with unease. {PRONOUN/s_c0/subject/CAP} can see strange, mist-like Twolegs floating around the glowing, unblinking face of a... pumpkin? The figures approach s_c0 and run their cold, furless paws through {PRONOUN/s_c0/poss} fur. s_c0 can hardly hear r_c0 asking {PRONOUN/s_c0/object} why {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} frozen in place."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "GHOST,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20
             }
         ],
         "fail_outcomes": [

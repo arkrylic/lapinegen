@@ -6175,46 +6175,6 @@
                         }
                     }
                 ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_bord_story_WrWrWr",
-                "strings": [
-                    "s_c0 sees the patrol competing to scare each other and derails it completely. Instead, {PRONOUN/s_c0/subject} {VERB/s_c0/spin/spins} a tale of truth, bringing the story of one of c_n's warrior ancestors to life. With how clear {PRONOUN/s_c0/poss} words are, it's almost like {PRONOUN/s_c0/subject} {VERB/s_c0/know/knows} the StarClan cat, even though that's impossible."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "STAR,2",
-                                "GHOST,3"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from was struck by the vividness of the ghost story cat_to told on patrol."
-                        }
-                    }
-                ]
             }
         ],
         "fail_outcomes": [
@@ -23085,25 +23045,6 @@
                     }
                 },
                 "exp_gained": 15
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol nervously heads towards the unblinking eyes, unsure of what lies ahead. As the strange object comes into view, s_c0 begins to bristle with unease. {PRONOUN/s_c0/subject/CAP} can see strange, mist-like Twolegs floating around the glowing, unblinking face of a... pumpkin? The figures approach s_c0 and run their cold, furless paws through {PRONOUN/s_c0/poss} fur. s_c0 can hardly hear r_c0 asking {PRONOUN/s_c0/object} why {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} frozen in place."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "GHOST,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20
             }
         ],
         "fail_outcomes": [

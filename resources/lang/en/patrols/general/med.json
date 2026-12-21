@@ -2278,7 +2278,6 @@
                         ],
                         "stat": {
                             "skill": [
-                                "GHOST,2",
                                 "STAR,2"
                             ]
                         }
@@ -2556,7 +2555,6 @@
                         ],
                         "stat": {
                             "skill": [
-                                "GHOST,1",
                                 "STAR,2"
                             ]
                         }
@@ -3052,7 +3050,6 @@
                     "p_l": {
                         "stat": {
                             "skill": [
-                                "GHOST,1",
                                 "STAR,2"
                             ]
                         }

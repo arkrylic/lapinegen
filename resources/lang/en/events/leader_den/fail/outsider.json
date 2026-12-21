@@ -618,29 +618,6 @@
       ]
   },
   {
-    "interaction_type": "hunt",
-    "event_text": "Just before c_n finds m_c, m_c hears a whisper on the wind, warning {PRONOUN/m_c/object} of what c_n does to outsiders. c_n can't find a hair on m_c's pelt this moon.",
-    "reputation": ["hostile"],
-    "rep_change": -1,
-    "m_c": {
-      "status": ["rogue", "kittypet", "loner", "former Clancat"],
-      "skill": [ "GHOST,1" ],
-      "new_thought": "Shivers, thanking the spirit that warned {PRONOUN/m_c/object}"
-    },
-      "relationships": [
-        {
-          "cats_from": ["m_c"],
-          "cats_to": ["some_clan"],
-          "mutual": false,
-          "values": ["like"],
-          "amount": -15,
-          "log": {
-            "cats_from": "cat_from received a paranormal warning that c_n means {PRONOUN/cat_from/object} harm."
-          }
-        }
-      ]
-  },
-  {
     "interaction_type": "search",
     "event_text": "Despite a long search, m_c could not be found by the Clan.",
     "reputation": ["any"],

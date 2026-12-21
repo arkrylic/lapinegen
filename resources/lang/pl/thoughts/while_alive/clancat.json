@@ -3284,67 +3284,6 @@
         }
     },
     {
-        "event_id": "ghost_skill_gen",
-        "strings": [
-            "Notes a cold spot in camp",
-            "Hears an unearthly humming",
-            "Never feels completely alone",
-            "Feels a strange tickle run over {PRONOUN/m_c/poss} spine"
-        ],
-        "involved_cats": {
-            "m_c": {
-                "stat": {
-                    "skill": [
-                        "GHOST,1"
-                    ]
-                }
-            }
-        }
-    },
-    {
-        "event_id": "ghost2_skill_gen",
-        "strings": [
-            "Notices a white blur at the edge of camp... but it's just cotton fluff",
-            "Spots a silhouette in the distance",
-            "Has seen the same strange pair of green eyes many times",
-            "Has seen the same strange pair of blue eyes many times",
-            "Has seen the same strange pair of amber eyes many times",
-            "Feels a shadow fall across {PRONOUN/m_c/object}, cast by nothing",
-            "Glimpses a specter in the territory"
-        ],
-        "involved_cats": {
-            "m_c": {
-                "stat": {
-                    "skill": [
-                        "GHOST,2"
-                    ]
-                }
-            }
-        }
-    },
-    {
-        "event_id": "ghost3_skill_gen",
-        "strings": [
-            "Hears a cat crying for help, but finds no cat there",
-            "Exchanges pleasantries with a long-dead cat",
-            "Discusses the Clan's past with a long-dead ancestor",
-            "Spends time with the ghosts hanging around camp",
-            "Feels sad {PRONOUN/m_c/subject} can't introduce {PRONOUN/m_c/poss} live friends to {PRONOUN/m_c/poss} dead ones",
-            "Feels unsettled by a ghost's description of dying",
-            "Stops to chat with a kittypet on the border, then realizes they died long ago",
-            "Has to apologize to a loner after incorrectly assuming they were a ghost"
-        ],
-        "involved_cats": {
-            "m_c": {
-                "stat": {
-                    "skill": [
-                        "GHOST,3"
-                    ]
-                }
-            }
-        }
-    },
-    {
         "event_id": "gen_mate",
         "strings": [
             "Is sharing prey with r_c",

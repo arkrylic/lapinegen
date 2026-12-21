@@ -2269,32 +2269,6 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "With the familiarity brought by {PRONOUN/s_c0/poss} connection to StarClan, s_c0 turns to the ghost haunting {PRONOUN/s_c0/poss} path, meeting {PRONOUN/s_c0/poss} star-walking ancestor with a purr and quiet confidence."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "GHOST,2",
-                                "STAR,2"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 30,
-                "supply": [
-                    {
-                        "type": "random_herbs",
-                        "adjust": "increase_medium"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
                     "With a hesitant nod, s_c0 greets the StarClan cat, nerves slowly fading as the two converse. Before the StarClan cat leaves, they bring warning of prophecy_list/s_c0."
                 ],
                 "involved_cats": {
@@ -2534,50 +2508,6 @@
                         "amount": 10,
                         "log": {
                             "cats_from": "cat_from was amazed to encounter a ghost while patrolling with cat_to."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "random_herbs",
-                        "adjust": "increase_medium"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "With the familiarity brought by {PRONOUN/s_c0/poss} connection to StarClan, s_c0 turns to the ghost haunting {PRONOUN/s_c0/poss} path, meeting {PRONOUN/s_c0/poss} star-walking ancestor with a purr and quiet confidence."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "GHOST,1",
-                                "STAR,2"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 30,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from was amazed by cat_to's confidence when the patrol encountered the spirit of a StarClan cat."
                         }
                     }
                 ],
@@ -3052,7 +2982,6 @@
                     "p_l": {
                         "stat": {
                             "skill": [
-                                "GHOST,1",
                                 "STAR,2"
                             ]
                         }
