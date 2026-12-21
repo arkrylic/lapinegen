@@ -321,44 +321,7 @@ class ProfileScreen(Screens):
                     self.clear_profile()
                     self.build_profile()
                     self.update_disabled_buttons_and_text()
-                # if the cat is dead, moves them to the opposite afterlife
-                if self.the_cat.dead:
-                    game.updated_afterlife_cats.add(self.the_cat)
 
-                    if self.the_cat == game.clan.instructor:
-                        # DF -> SC
-                        if self.the_cat.status.group == CatGroup.DARK_FOREST:
-                            self.the_cat.status.add_to_group(
-                                new_group_ID=CatGroup.STARCLAN_ID
-                            )
-                        # SC -> DF
-                        else:
-                            self.the_cat.status.add_to_group(
-                                new_group_ID=CatGroup.DARK_FOREST_ID
-                            )
-
-                        self.the_cat.assign_thought(CatThought.IS_GUIDE)
-                        self.the_cat.pelt.rebuild_sprite = True
-                    else:
-                        # DF -> UR
-                        if self.the_cat.status.group == CatGroup.DARK_FOREST:
-                            self.the_cat.status.add_to_group(
-                                new_group_ID=CatGroup.UNKNOWN_RESIDENCE_ID
-                            )
-                        # UR -> SC
-                        elif self.the_cat.status.group == CatGroup.UNKNOWN_RESIDENCE:
-                            self.the_cat.status.add_to_group(
-                                new_group_ID=CatGroup.STARCLAN_ID
-                            )
-                        # SC -> DF
-                        else:
-                            self.the_cat.status.add_to_group(
-                                new_group_ID=CatGroup.DARK_FOREST_ID
-                            )
-                        self.the_cat.assign_thought(CatThought.ON_AFTERLIFE_CHANGE)
-                        self.the_cat.pelt.rebuild_sprite = True
-
-                    update_afterlife_temper()
                 self.clear_profile()
                 self.build_profile()
                 self.update_disabled_buttons_and_text()
@@ -2234,32 +2197,8 @@ class ProfileScreen(Screens):
             # SET ACCORDING TO DEATH STATE
             if self.the_cat.dead:
                 # EXILE LAYER
-                if self.the_cat == game.clan.instructor:
-                    text = "screens.profile.exile_df"
-                    layer = self.df
-                    if self.the_cat.status.group == CatGroup.DARK_FOREST:
-                        text = "screens.profile.guide_sc"
-                        layer = self.sc
-                else:
-                    text = "screens.profile.exile_df"
-                    layer = self.df
-                    if self.the_cat.status.group == CatGroup.DARK_FOREST:
-                        text = "screens.profile.send_ur"
-                        layer = self.ur
-                    elif self.the_cat.status.group == CatGroup.UNKNOWN_RESIDENCE:
-                        text = "screens.profile.guide_sc"
-                        layer = self.sc
-
-                self.exile_layer = UIModifiedImage(
-                    ui_scale(pygame.Rect((578, 450), (172, 46))),
-                    pygame.transform.scale(
-                        layer,
-                        ui_scale_dimensions((172, 46)),
-                    ),
-                    starting_height=2,
-                )
                 self.exile_layer.disable()
-                self.exile_cat_button.enable()
+                self.exile_cat_button.disable()
                 self.exile_cat_button.join_focus_sets(self.exile_layer)
 
                 # OTHER BUTTON STATES

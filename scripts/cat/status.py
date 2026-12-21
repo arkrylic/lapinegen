@@ -579,21 +579,7 @@ class Status:
         )
 
     def get_default_afterlife_id(self):
-        """
-        Gets default afterlife id of cat.
-
-        Clancats and former Clancats go to their guide's afterlife, while outsiders
-        go to the unknown residence.
-        """
-        # if we have an outsider who has never been a clancat, they go to the unknown residence
-        if self.is_outsider and (
-            self.is_exiled(CatGroup.PLAYER_CLAN_ID) or not self.is_former_clancat
-        ):
-            return CatGroup.UNKNOWN_RESIDENCE_ID
-
-        # meanwhile clan cats go wherever their guide points them
-        if game.clan and game.clan.instructor:
-            return game.clan.instructor.status.group_ID
+        
         return CatGroup.STARCLAN_ID
 
     def send_to_afterlife(self, target_ID: str = None):

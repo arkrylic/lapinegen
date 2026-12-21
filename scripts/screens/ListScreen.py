@@ -61,8 +61,6 @@ class ListScreen(Screens):
     living_group_names = ("general.your_clan", "general.cotc")
     dead_group_names = (
         "general.starclan",
-        "general.unknown_residence",
-        "general.dark_forest",
     )
 
     def __init__(self, name=None):
