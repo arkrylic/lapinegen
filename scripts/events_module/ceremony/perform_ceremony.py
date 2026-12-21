@@ -404,7 +404,6 @@ def _is_suitable_medcat_app(cat) -> bool:
         SkillPath.STAR,
         SkillPath.DREAM,
         SkillPath.CLAIRVOYANT,
-        SkillPath.GHOST,
         SkillPath.CAMP,
     ]
 

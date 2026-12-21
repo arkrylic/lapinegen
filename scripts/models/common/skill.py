@@ -23,12 +23,10 @@ class Skills(Enum):
     CAMP = "CAMP"
     HEALER = "HEALER"
     STAR = "STAR"
-    DARK = "DARK"
     OMEN = "OMEN"
     DREAM = "DREAM"
     CLAIRVOYANT = "CLAIRVOYANT"
     PROPHET = "PROPHET"
-    GHOST = "GHOST"
 
     # these ones are NOT real skills! DO NOT USE THEM!!
     # they're just here so that the tests don't error out.

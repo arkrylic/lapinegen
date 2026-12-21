@@ -42,8 +42,6 @@ class SkillPath(Enum):
     DREAM = ("DREAM,0", "DREAM,1", "DREAM,2", "DREAM,3")
     CLAIRVOYANT = ("CLAIRVOYANT,0", "CLAIRVOYANT,1", "CLAIRVOYANT,2", "CLAIRVOYANT,3")
     PROPHET = ("PROPHET,0", "PROPHET,1", "PROPHET,2", "PROPHET,3")
-    GHOST = ("GHOST,0", "GHOST,1", "GHOST,2", "GHOST,3")
-    DARK = ("DARK,0", "DARK,1", "DARK,2", "DARK,3")
 
     @staticmethod
     def get_random(exclude: list = ()):
@@ -52,14 +50,12 @@ class SkillPath(Enum):
         uncommon_paths = [
             i
             for i in (
-                SkillPath.GHOST,
                 SkillPath.PROPHET,
                 SkillPath.CLAIRVOYANT,
                 SkillPath.DREAM,
                 SkillPath.OMEN,
                 SkillPath.STAR,
                 SkillPath.HEALER,
-                SkillPath.DARK,
             )
             if i not in exclude
         ]
@@ -119,8 +115,6 @@ class Skill:
         SkillPath.DREAM: "dreaming",
         SkillPath.CLAIRVOYANT: "predicting",
         SkillPath.PROPHET: "prophesying",
-        SkillPath.GHOST: "ghosts",
-        SkillPath.DARK: "dark forest",
     }
 
     def __init__(self, path: SkillPath, points: int = 0, interest_only: bool = False):
@@ -278,8 +272,6 @@ class CatSkills:
         SkillPath.DREAM: SkillTypeFlag.SUPERNATURAL,
         SkillPath.CLAIRVOYANT: SkillTypeFlag.SUPERNATURAL | SkillTypeFlag.OBSERVANT,
         SkillPath.PROPHET: SkillTypeFlag.SUPERNATURAL,
-        SkillPath.GHOST: SkillTypeFlag.SUPERNATURAL,
-        SkillPath.DARK: SkillTypeFlag.SUPERNATURAL,
     }
 
     # pylint: enable=unsupported-binary-operation
