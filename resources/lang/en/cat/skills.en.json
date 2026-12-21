@@ -160,20 +160,6 @@
         "PROPHET,0.5": "studies prophecies",
         "PROPHET,1": "prophecy seeker",
         "PROPHET,2": "prophecy interpreter",
-        "PROPHET,3": "prophet",
-
-        "ghosts": "ghosts",
-        "GHOST,0": "morbid curiosity",
-        "GHOST,0.5": "notices wisps",
-        "GHOST,1": "ghost sense",
-        "GHOST,2": "ghost sight",
-        "GHOST,3": "ghost speaker",
-
-        "dark forest": "dark forest",
-        "DARK,0": "watches the shadows",
-        "DARK,0.5": "curious about the Dark Forest",
-        "DARK,1": "Dark Forest affinity",
-        "DARK,2": "deep Dark Forest bond",
-        "DARK,3": "unshakable Dark Forest link"
+        "PROPHET,3": "prophet"
     }
 }

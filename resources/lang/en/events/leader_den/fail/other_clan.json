@@ -377,17 +377,6 @@
   },
   {
     "interaction_type": "praise",
-    "event_text": "At the Gathering, m_c senses a bitter, hateful spirit hovering around o_c_n's leader. m_c congratulates o_c_n's leader on dealing with traitors, but o_c_n's leader's eyes flash darkly. Sore subject, apparently.",
-    "rel_change": -3,
-    "m_c": { 
-      "trait": [ "bloodthirsty" ],
-      "skill": [ "GHOST,1", "DARK,1" ]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
-  },
-  {
-    "interaction_type": "praise",
     "event_text": "At the Gathering, m_c notes that o_c_n's leader has very pronounced, long toes and tells them they'd be a great runner with those grippy helpers. m_c winces the moment the words are out of {PRONOUN/m_c/poss} mouth, and sure enough, o_c_n's leader doesn't seem to find this a great compliment.",
     "rel_change": -1,
     "m_c": { 
@@ -1389,17 +1378,6 @@
     },
     "player_clan_temper": ["any"],
     "other_clan_temper": ["proud", "bloodthirsty"]
-  },
-  {
-    "interaction_type": "appease",
-    "event_text": "During the Gathering, m_c warns o_c_n's leader that unless they back down, m_c will tell {PRONOUN/m_c/poss} super scary friends from the dark place to come get them. o_c_n's leader is unimpressed by this.",
-    "rel_change": 0,
-    "m_c": {
-      "skill": ["DARK,1"],
-      "trait": ["childish"]
-    },
-    "player_clan_temper": ["any"],
-    "other_clan_temper": ["any"]
   },
   {
     "interaction_type": "appease",

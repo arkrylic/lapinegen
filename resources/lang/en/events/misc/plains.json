@@ -221,7 +221,7 @@
             "age": [],
             "status": [],
             "relationship_status": [],
-            "skill": ["STAR,0", "DARK,0", "OMEN,0", "CLAIRVOYANT,0", "PROPHET,0"],
+            "skill": ["STAR,0", "OMEN,0", "CLAIRVOYANT,0", "PROPHET,0"],
             "trait": [],
             "backstory": [],
             "dies": false

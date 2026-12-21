@@ -2270,62 +2270,6 @@
         }
     },
     {
-        "event_id": "gen_misc_any_dark1",
-        "location": [
-            "any"
-        ],
-        "season": [
-            "any"
-        ],
-        "frequency": 2,
-        "event_text": "m_c's dreams one night were filled with flashing teeth and blood-scent. {PRONOUN/m_c/subject/CAP} woke up screaming.",
-        "m_c": {
-            "age": [
-                "any"
-            ],
-            "status": [
-                "any"
-            ],
-            "skill": [
-                "DARK,1"
-            ]
-        },
-        "relationships": [
-            {
-                "cats_from": ["some_clan"],
-                "cats_to": ["m_c"],
-                "values": ["comfort"],
-                "amount": -10,
-                "mutual": false,
-                "log": {
-                    "cats_from": "cat_from was woken up in the middle of the night by cat_to screaming."
-                }
-            }
-        ]
-    },
-    {
-        "event_id": "gen_misc_any_ghost1",
-        "location": [
-            "any"
-        ],
-        "season": [
-            "any"
-        ],
-        "frequency": 4,
-        "event_text": "m_c thought {PRONOUN/m_c/subject} saw a familiar wispy form lingering at the edge of camp, but it disappeared before {PRONOUN/m_c/subject} could be sure.",
-        "m_c": {
-            "age": [
-                "any"
-            ],
-            "status": [
-                "any"
-            ],
-            "skill": [
-                "GHOST,1"
-            ]
-        }
-    },
-    {
         "event_id": "multi_misc_leaffall_misc1",
         "location": [
             "forest",
@@ -13311,9 +13255,7 @@
         "m_c": {
             "skill": [
                 "STAR,2",
-                "DARK,2",
-                "DREAM,2",
-                "GHOST,2"
+                "DREAM,2"
             ]
         },
         "r_c": {},
@@ -13360,7 +13302,6 @@
         "r_c": {
             "skill": [
                 "STAR,2",
-                "DARK,2",
                 "DREAM,2"
             ]
         },
@@ -17128,75 +17069,6 @@
                 }
             }
         ]
-    },
-    {
-        "event_id": "gen_misc_leader_darkforest1",
-        "location": [
-            "any"
-        ],
-        "season": [
-            "any"
-        ],
-        "frequency": 4,
-        "event_text": "m_c dreamed of darkness and cold. A shudder rolled through {PRONOUN/m_c/object} as {PRONOUN/m_c/subject} noticed r_c staring back at {PRONOUN/m_c/object}. {PRONOUN/r_c/subject/CAP} were silent, ready to pounce. When m_c woke, the unease lingered on {PRONOUN/m_c/poss} pelt, a reminder of the message received.",
-        "m_c": {
-            "age": [
-                "any"
-            ],
-            "skill": [
-                "DARK,3"
-            ],
-            "status": [
-                "leader"
-            ]
-        },
-        "r_c": {
-            "age": [
-                "any"
-            ],
-            "status": [
-                "leader"
-            ],
-            "group": [
-                "dark_forest"
-            ]
-        }
-    },
-    {
-        "event_id": "gen_misc_darkforestparent_taunt1",
-        "location": [
-            "any"
-        ],
-        "season": [
-            "any"
-        ],
-        "frequency": 4,
-        "event_text": "m_c dreamed of r_c lurking in the shadows. Voices emerged from the dark and circled the two in bitter coldness. m_c woke gasping, the words still crawling under {PRONOUN/m_c/poss} skin.",
-        "m_c": {
-            "age": [
-                "any"
-            ],
-            "skill": [
-                "DARK,2"
-            ],
-            "status": [
-                "any"
-            ],
-            "relationship_status": [
-                "child/parent"
-            ]
-        },
-        "r_c": {
-            "age": [
-                "any"
-            ],
-            "status": [
-                "any"
-            ],
-            "group": [
-                "dark_forest"
-            ]
-        }
     },
     {
         "event_id": "gen_acc_appfeathers",

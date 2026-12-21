@@ -474,7 +474,7 @@
     "rep_change": -5,
     "m_c": {
       "status": ["loner", "rogue", "kittypet" ],
-      "skill": [ "DARK,3", "STAR,3" ],
+      "skill": [ "STAR,3" ],
       "kit_thought": "Shivers in the rain"
     }
   },

@@ -2826,61 +2826,6 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 can't help {PRONOUN/s_c0/poss} fascination as p_l speaks about how a warrior was so powerful that they needed to tear a hole in Silverpelt just to be able to stop them. s_c0 hopes to one day be that powerful."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "stat": {
-                            "skill": [
-                                "DARK,1"
-                            ]
-                        },
-                        "prior_abbreviation": [
-                            "-p_l",
-                            "-r_c0"
-                        ]
-                    }
-                },
-                "exp_gained": 30,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": 8,
-                        "log": {
-                            "cats_from": "cat_from enjoyed cat_to's story about the creation of the Dark Forest."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "comfort"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from was flattered by how interested cat_to was in {PRONOUN/cat_from/poss} story about the creation of the Dark Forest."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
                     "s_c0 hears the tale and is inspired. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/wish/wishes} {PRONOUN/s_c0/subject} {VERB/s_c0/were/was} as strong as the cats in the tale."
                 ],
                 "involved_cats": {
@@ -3012,77 +2957,6 @@
                         "condition": [
                             "constant_nightmares"
                         ]
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l notices how eager and happy s_c0 seems to be and feels a bit uneasy after finishing the tale. No cat should be <i>that</i> pleased to hear this story..."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "stat": {
-                            "skill": [
-                                "DARK,1"
-                            ]
-                        },
-                        "prior_abbreviation": [
-                            "-p_l",
-                            "-r_c0"
-                        ]
-                    }
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": 8,
-                        "log": {
-                            "cats_from": "cat_from enjoyed cat_to's story about the creation of the Dark Forest."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "s_c0"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from was fascinated by cat_to's story of a cat so powerful that StarClan themselves had to strike them down."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust"
-                        ],
-                        "amount": -10,
-                        "log": {
-                            "cats_from": "cat_from felt uneasy about how fascinated cat_to was by the story of the Dark Forest's creation."
-                        }
                     }
                 ]
             },

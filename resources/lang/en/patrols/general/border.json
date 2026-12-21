@@ -5342,7 +5342,7 @@
                         ],
                         "stat": {
                             "skill": [
-                                "FIGHTER,3", "DARK,2"
+                                "FIGHTER,3"
                             ],
                             "trait": [
                                 "bloodthirsty",

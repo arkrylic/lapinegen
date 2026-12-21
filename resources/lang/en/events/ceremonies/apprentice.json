@@ -2896,7 +2896,7 @@
         "involved_cats": {
             "m_c": {
                 "stat": {
-                    "skill": ["STAR,0", "DARK,0", "OMEN,0", "PROPHET,0"]
+                    "skill": ["STAR,0", "OMEN,0", "PROPHET,0"]
                 }
             },
             "r_c0": {},

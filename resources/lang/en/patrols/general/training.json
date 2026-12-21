@@ -21288,9 +21288,7 @@
             "p_l": {
                 "stat": {
                     "skill": [
-                        "STAR,1",
-                        "GHOST,1",
-                        "DARK,1"
+                        "STAR,1"
                     ],
                     "trait": []
                 }

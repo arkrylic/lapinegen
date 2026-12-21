@@ -569,7 +569,7 @@
     "m_c": {
       "age": ["any"],
       "status": ["any"],
-      "skill": ["GHOST,2", "STAR,2", "DARK,2"]
+      "skill": ["STAR,2"]
     }
   },
   {

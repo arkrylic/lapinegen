@@ -3385,9 +3385,7 @@
                         ],
                         "stat": {
                             "skill": [
-                                "CLAIRVOYANT,0",
-                                "GHOST,0",
-                                "DARK,0"
+                                "CLAIRVOYANT,0"
                             ]
                         }
                     }

@@ -53,9 +53,7 @@
                     "p_l": {
                         "stat": {
                             "skill": [
-                                "STAR,0",
-                                "DARK,0",
-                                "GHOST,0"
+                                "STAR,0"
                             ]
                         }
                     }

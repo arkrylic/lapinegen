@@ -3129,9 +3129,7 @@
             "m_c": {
                 "stat": {
                     "skill": [
-                        "STAR,2",
-                        "DARK,2",
-                        "GHOST,1"
+                        "STAR,2"
                     ]
                 }
             },
@@ -3142,56 +3140,6 @@
                 "group": [
                     "-afterlife"
                 ]
-            }
-        }
-    },
-    {
-        "event_id": "dark_skill_gen",
-        "strings": [
-            "Feels an ominous presence behind {PRONOUN/m_c/object}",
-            "Notices r_c casts more than one shadow",
-            "Catches the scent of crowfood",
-            "Senses something watching from the darkness",
-            "Tastes blood for a heartbeat",
-            "Remembers stories of {PRONOUN/m_c/poss} most frightening ancestors",
-            "Wakes from a dream in a cold sweat",
-            "Seems to be avoiding {PRONOUN/m_c/poss} nest",
-            "Turns around suddenly, but no cat is there",
-            "Dreams of teeth",
-            "Remembers disturbing things that never happened to {PRONOUN/m_c/object}"
-        ],
-        "involved_cats": {
-            "m_c": {
-                "stat": {
-                    "skill": [
-                        "DARK,1"
-                    ]
-                }
-            },
-            "r_c": {
-                "group": [
-                    "-afterlife"
-                ]
-            }
-        }
-    },
-    {
-        "event_id": "rc_dark_skill_gen",
-        "strings": [
-            "Notices r_c casts more than one shadow",
-            "Feels uneasy around r_c",
-            "Wonders how r_c learned a particular battle move"
-        ],
-        "involved_cats": {
-            "r_c": {
-                "group": [
-                    "-afterlife"
-                ],
-                "stat": {
-                    "skill": [
-                        "DARK,1"
-                    ]
-                }
             }
         }
     },
