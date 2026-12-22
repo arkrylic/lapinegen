@@ -379,7 +379,7 @@ class History:
         )
 
     def add_afterlife_acceptance(
-        self, guide_afterlife: CatGroup, is_kit=False, contentious=False, rejected=False
+        self, guide_afterlife: CatGroup, is_kit=False, contentious=False
     ):
         """
         Adds afterlife acceptance text to the cat's history. If using an optional parameter, should set only one out of
@@ -404,10 +404,6 @@ class History:
             elif contentious:
                 self.afterlife_acceptance = random.choice(
                     afterlife_acceptance_options[f"{afterlife}_contentious"]
-                )
-            elif rejected:
-                self.afterlife_acceptance = random.choice(
-                    afterlife_acceptance_options[f"{afterlife}_rejected"]
                 )
             else:
                 self.afterlife_acceptance = random.choice(
