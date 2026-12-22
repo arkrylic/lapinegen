@@ -98,10 +98,6 @@ class ProfileScreen(Screens):
         "resources/images/conditions_tab_backdrop.png"
     ).convert_alpha()
 
-    df = image_cache.load_image("resources/images/buttons/exile_df.png").convert_alpha()
-    sc = image_cache.load_image("resources/images/buttons/guide_sc.png").convert_alpha()
-    ur = image_cache.load_image("resources/images/buttons/send_ur.png").convert_alpha()
-
     # Keep track of current tabs open. Can be used to keep tabs open when pages are switched, and
     # helps with exiting the screen
     open_tab = None
@@ -2057,14 +2053,6 @@ class ProfileScreen(Screens):
                 starting_height=2,
                 manager=MANAGER,
             )
-            self.exile_layer = UIModifiedImage(
-                ui_scale(pygame.Rect((578, 450), (172, 36))),
-                pygame.transform.scale(
-                    self.df,
-                    ui_scale_dimensions((172, 36)),
-                ),
-            )
-            self.exile_layer.disable()
             self.kill_cat_button = UIImageButton(
                 ui_scale(pygame.Rect((578, 486), (172, 36))),
                 "screens.profile.kill_cat",
@@ -2173,7 +2161,6 @@ class ProfileScreen(Screens):
             # EXILE BUTTON RESET
             if self.exile_cat_button:
                 self.exile_cat_button.kill()
-                self.exile_layer.kill()
 
             self.exile_cat_button = UISurfaceImageButton(
                 ui_scale(pygame.Rect((578, 450), (172, 36))),
@@ -2197,9 +2184,7 @@ class ProfileScreen(Screens):
             # SET ACCORDING TO DEATH STATE
             if self.the_cat.dead:
                 # EXILE LAYER
-                self.exile_layer.disable()
                 self.exile_cat_button.disable()
-                self.exile_cat_button.join_focus_sets(self.exile_layer)
 
                 # OTHER BUTTON STATES
                 self.leave_clan_button.hide()
@@ -2324,8 +2309,6 @@ class ProfileScreen(Screens):
             self.kill_cat_button.kill()
             self.exile_cat_button.kill()
             self.leave_clan_button.kill()
-            if hasattr(self, "exile_layer"):
-                self.exile_layer.kill()
             self.destroy_accessory_button.kill()
         elif self.open_tab == "history":
             self.backstory_background.kill()

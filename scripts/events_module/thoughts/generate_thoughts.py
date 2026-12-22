@@ -267,6 +267,7 @@ def _load_allowed_thoughts(thought_type: CatThought, main_cat: Cat):
         else:
             new_path = f"{start_path}/{main_cat.status.group}"
 
+        # this is causing problems, come back to look at it later
         if not is_leader:
             thoughts = load_text_pool_events(f"{new_path}/general.json")
         else:
