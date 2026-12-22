@@ -172,12 +172,7 @@ class LoadCatFactory(BaseCatFactory):
         dead, df, driven_out, exiled, outside = old_bools
 
         if dead and not status.group.is_afterlife():
-            if df:
-                status.send_to_afterlife(target_ID=CatGroup.DARK_FOREST_ID)
-            elif outside:
-                status.send_to_afterlife(target_ID=CatGroup.UNKNOWN_RESIDENCE_ID)
-            else:
-                status.send_to_afterlife(target_ID=CatGroup.STARCLAN_ID)
+            status.send_to_afterlife(target_ID=CatGroup.STARCLAN_ID)
         elif exiled:
             status.exile_from_group()
         elif outside and not status.is_outsider:

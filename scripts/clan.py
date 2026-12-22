@@ -255,7 +255,6 @@ class Clan:
         switch_set_value(Switch.clan_save_id, self.save_id)
         reset_loaded_clan_settings()
         game.starclan = Afterlife()
-        game.dark_forest = Afterlife()
         instructor_rank = choice(
             (
                 CatRank.APPRENTICE,
@@ -654,10 +653,7 @@ class Clan:
         """
         Adds guide's facet influences to their current afterlife
         """
-        if game.clan.instructor.status.group == CatGroup.STARCLAN:
-            game.starclan.adjust_facets_by_cat(game.clan.instructor)
-        elif game.clan.instructor.status.group == CatGroup.DARK_FOREST:
-            game.dark_forest.adjust_facets_by_cat(game.clan.instructor)
+        game.starclan.adjust_facets_by_cat(game.clan.instructor)
 
     def load_clan_json(self):
         """

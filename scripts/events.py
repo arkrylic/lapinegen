@@ -370,15 +370,6 @@ def update_afterlife_temper():
             if c.ID in game.dark_forest.influencing_cats:
                 game.dark_forest.adjust_facets_by_cat(c, do_removal=True)
 
-        # now do same for DF
-        elif (
-            c.status.group == CatGroup.DARK_FOREST
-            and c.ID not in game.dark_forest.influencing_cats
-        ):
-            game.dark_forest.adjust_facets_by_cat(c)
-            if c.ID in game.starclan.influencing_cats:
-                game.starclan.adjust_facets_by_cat(c, do_removal=True)
-
     game.updated_afterlife_cats.clear()
 
 

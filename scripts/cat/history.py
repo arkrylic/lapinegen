@@ -391,11 +391,7 @@ class History:
         :param rejected: `True` if cat is rejected from `guide_afterlife`. They will go to the opposite one instead.
         """
 
-        afterlife = None
-        if guide_afterlife == CatGroup.STARCLAN:
-            afterlife = "starclan"
-        elif guide_afterlife == CatGroup.DARK_FOREST:
-            afterlife = "dark_forest"
+        afterlife = "starclan"
 
         if afterlife:
             afterlife_acceptance_options = History.history_options[
