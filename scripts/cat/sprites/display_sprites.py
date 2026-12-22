@@ -299,11 +299,7 @@ def _draw_sprite(
 
     if not dead:
         new_sprite.blit(sprites.sprites[f"lineart_{cat_sprite}"], (0, 0))
-    elif cat.status.group == CatGroup.UNKNOWN_RESIDENCE:
-        new_sprite.blit(sprites.sprites[f"lineart_ur_{cat_sprite}"], (0, 0))
-    elif cat.status.group == CatGroup.DARK_FOREST:
-        new_sprite.blit(sprites.sprites[f"lineart_df_{cat_sprite}"], (0, 0))
-    elif dead:
+    else:
         new_sprite.blit(sprites.sprites[f"lineart_sc_{cat_sprite}"], (0, 0))
     # draw skin and scar masks
     blendmode = pygame.BLEND_RGBA_MIN
@@ -423,28 +419,6 @@ def _draw_sprite(
                 sprites.sprites[f"line_sc_overlay_{cat_sprite}"],
                 (0, 0),
             )
-        elif cat.status.group == CatGroup.UNKNOWN_RESIDENCE:
-            # underlay
-            temp_sprite.blit(
-                sprites.sprites[f"line_ur_underlay_{cat_sprite}"],
-                (0, 0),
-            )
-
-            # cat sprite
-            temp_sprite.blit(new_sprite, (0, 0))
-
-            # overlay
-            temp_sprite.blit(
-                sprites.sprites[f"line_ur_overlay_{cat_sprite}"],
-                (0, 0),
-            )
-        elif cat.status.group == CatGroup.DARK_FOREST:
-            # no underlay
-
-            # cat sprite
-            temp_sprite.blit(new_sprite, (0, 0))
-
-            # no overlay
 
         new_sprite = temp_sprite
 

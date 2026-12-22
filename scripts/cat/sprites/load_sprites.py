@@ -596,13 +596,7 @@ class Sprites:
             biome_platforms = platformsheet.subsurface(
                 pygame.Rect(0, order.index("dead") * 70, 640, 70)
             )
-
-            if group == CatGroup.DARK_FOREST:
-                return biome_platforms.subsurface(pygame.Rect(0 + offset, 0, 80, 70))
-            elif group == CatGroup.STARCLAN:
-                return biome_platforms.subsurface(pygame.Rect(160 + offset, 0, 80, 70))
-            elif group == CatGroup.UNKNOWN_RESIDENCE:
-                return biome_platforms.subsurface(pygame.Rect(320 + offset, 0, 80, 70))
+            return biome_platforms.subsurface(pygame.Rect(160 + offset, 0, 80, 70))
 
         biome_platforms = platformsheet.subsurface(
             pygame.Rect(0, order.index(biome) * 70, 640, 70)
